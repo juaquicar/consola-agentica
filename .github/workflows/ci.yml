@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Compilar
+        run: python -m py_compile agentes.py
+      - name: Listado desde el fichero suelto
+        run: python agentes.py -l -a
+      - name: Instalar y ejecutar la orden
+        run: |
+          pip install .
+          agentes --help
+          agentes -l -a
