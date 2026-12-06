@@ -5,7 +5,7 @@ Gracias por el interés. Incidencias y pull requests son bienvenidos, en españo
 ## Principios
 
 - **Un solo fichero.** Todo vive en `agentes.py`.
-- **Sin dependencias.** Solo la biblioteca estándar de Python (3.9+).
+- **Sin dependencias.** Solo la biblioteca estándar de Python (3.10+).
 - **Solo lectura.** El visor nunca escribe en los datos de los agentes; lo único que ejecuta es `tmux`.
 
 ## Probar cambios

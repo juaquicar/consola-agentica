@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/juaquicar/consola-agentica/actions/workflows/ci.yml/badge.svg)](https://github.com/juaquicar/consola-agentica/actions/workflows/ci.yml)
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
-![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 ![Linux](https://img.shields.io/badge/plataforma-Linux-lightgrey.svg)
 
 Visor de terminal para todas las sesiones de **Claude Code**, **Codex** y **opencode** que hay en marcha en tu equipo Linux, tanto las abiertas en el escritorio como las lanzadas por SSH. Una lista, una vista previa en vivo y, si la sesión corre en tmux, un salto directo a ella.
@@ -41,7 +41,7 @@ curl -fsSL https://raw.githubusercontent.com/juaquicar/consola-agentica/main/age
 chmod +x ~/.local/bin/agentes
 ```
 
-Requisitos: Linux (lee `/proc`), Python 3.9 o superior y `tmux` si quieres entrar en las sesiones o crear nuevas.
+Requisitos: Linux (lee `/proc`), Python 3.10 o superior y `tmux` si quieres entrar en las sesiones o crear nuevas.
 
 ## Uso
 
